@@ -170,7 +170,7 @@ Web Unblocker uses AI to help users prevent CAPTCHA and gain access to public da
 
 ```npm install node-fetch https-proxy-agent```
 
-### 2. [Sign up to Oxylabs](https://dashboard.oxylabs.io/en/) and get your credentials for using the API. 
+### 2. [Sign up to Oxylabs](https://dashboard.oxylabs.io/en/?utm_source=github&utm_medium=referral&utm_content=bypass-captcha-puppeteer&groupid=877) and get your credentials for using the API. 
 
 ### 3. Before importing the libraries, open the package.json file and enter these lines `"type": "module"`, for example:
 
