@@ -1,8 +1,8 @@
-[![Oxylabs promo code](https://raw.githubusercontent.com/oxylabs/product-integrations/refs/heads/master/Affiliate-Universal-1090x275.png)](https://oxylabs.io/pages/gitoxy?utm_source=github&utm_medium=referral&utm_content=bypass-captcha-puppeteer&utm_campaign=banner&groupid=877)
+[![Oxylabs promo code](https://raw.githubusercontent.com/oxylabs/product-integrations/refs/heads/master/Affiliate-Universal-1090x275.png)](https://oxylabs.io/pages/gitoxy?utm_source=github&utm_medium=referral&utm_content=handle-captcha-puppeteer&utm_campaign=banner&groupid=877)
 
-<a href="https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=bypass-captcha-puppeteer&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/🚀_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
-<a href="https://developers.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=bypass-captcha-puppeteer&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/📚_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
-<a href="https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=bypass-captcha-puppeteer&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/📊_Dashboard-2EA44F?style=for-the-badge" alt="Dashboard"></a>
+<a href="https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=handle-captcha-puppeteer&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/🚀_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
+<a href="https://developers.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=handle-captcha-puppeteer&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/📚_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
+<a href="https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=handle-captcha-puppeteer&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/📊_Dashboard-2EA44F?style=for-the-badge" alt="Dashboard"></a>
 <a href="https://discord.gg/Pds3gBmKMH"><img src="https://img.shields.io/badge/💬_Discord-5865F2?style=for-the-badge" alt="Discord"></a>
 <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/▶️_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
 
@@ -187,7 +187,7 @@ Web Unblocker uses AI to help users prevent CAPTCHA and gain access to public da
 
 ```npm install node-fetch https-proxy-agent```
 
-### 2. [Sign up to Oxylabs](https://dashboard.oxylabs.io/en/?utm_source=github&utm_medium=referral&utm_content=bypass-captcha-puppeteer&groupid=877) and get your credentials for using the API. 
+### 2. [Sign up to Oxylabs](https://dashboard.oxylabs.io/en/?utm_source=github&utm_medium=referral&utm_content=handle-captcha-puppeteer&groupid=877) and get your credentials for using the API. 
 
 ### 3. Before importing the libraries, open the package.json file and enter these lines `"type": "module"`, for example:
 
@@ -299,7 +299,7 @@ const password = '<Your-password>';
 - **Access handled for you:** JavaScript rendering, proxy rotation and traffic challenges are the service's problem, not your code's.
 - **One of the largest proxy pools on the market:** 175M+ residential IPs across 195 countries, with country, city, state, ZIP, ASN and coordinate-level targeting.
 - **Stability you can plan around:** an average 99.9% uptime, with 24/7 system maintenance by in-house engineers.
-- **Pay for results, not attempts:** you are charged for successfully delivered results — see [pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=bypass-captcha-puppeteer&groupid=877).
+- **Pay for results, not attempts:** you are charged for successfully delivered results — see [pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=handle-captcha-puppeteer&groupid=877).
 - **Support around the clock:** 24/7 support, trusted by 15,000+ clients globally.
 
 To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
@@ -334,11 +334,11 @@ commercially important.
 
 ## Learn more
 
-- [Web Unblocker](https://oxylabs.io/products/web-unblocker?utm_source=github&utm_medium=referral&utm_content=bypass-captcha-puppeteer&groupid=877)
-- [Web Unblocker documentation](https://developers.oxylabs.io/products/web-unblocker?utm_source=github&utm_medium=referral&utm_content=bypass-captcha-puppeteer&groupid=877)
-- [Pricing](https://oxylabs.io/products/web-unblocker/pricing?utm_source=github&utm_medium=referral&utm_content=bypass-captcha-puppeteer&groupid=877)
-- [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=bypass-captcha-puppeteer&groupid=877)
+- [Web Unblocker](https://oxylabs.io/products/web-unblocker?utm_source=github&utm_medium=referral&utm_content=handle-captcha-puppeteer&groupid=877)
+- [Web Unblocker documentation](https://developers.oxylabs.io/products/web-unblocker?utm_source=github&utm_medium=referral&utm_content=handle-captcha-puppeteer&groupid=877)
+- [Pricing](https://oxylabs.io/products/web-unblocker/pricing?utm_source=github&utm_medium=referral&utm_content=handle-captcha-puppeteer&groupid=877)
+- [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=handle-captcha-puppeteer&groupid=877)
 
 ## Contacts
 
-If you have questions or need support, reach out at [support@oxylabs.io](mailto:support@oxylabs.io), through live chat on the [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=bypass-captcha-puppeteer&groupid=877), or join our [Discord community](https://discord.gg/Pds3gBmKMH). You can also watch on [YouTube](https://www.youtube.com/@oxylabs) and follow Oxylabs on [GitHub](https://github.com/oxylabs). For enterprise inquiries, contact your dedicated account manager.
+If you have questions or need support, reach out at [support@oxylabs.io](mailto:support@oxylabs.io), through live chat on the [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=handle-captcha-puppeteer&groupid=877), or join our [Discord community](https://discord.gg/Pds3gBmKMH). You can also watch on [YouTube](https://www.youtube.com/@oxylabs) and follow Oxylabs on [GitHub](https://github.com/oxylabs). For enterprise inquiries, contact your dedicated account manager.
