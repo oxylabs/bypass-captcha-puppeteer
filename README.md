@@ -7,13 +7,30 @@
 <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/▶️_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
 
 
-# How to Bypass CAPTCHA With Puppeteer
+# How to Handle CAPTCHA With Puppeteer
 
-- [How to Bypass CAPTCHA With Puppeteer](#how-to-bypass-captcha-with-puppeteer)
-  * [Using Puppeteer-stealth to bypass CAPTCHA](#using-puppeteer-stealth-to-bypass-captcha)
+- [How to Handle CAPTCHA With Puppeteer](#how-to-handle-captcha-with-puppeteer)
+  * [Using puppeteer-extra-plugin-stealth to handle CAPTCHA](#using-puppeteer-extra-plugin-stealth-to-handle-captcha)
   * [Using Web Unblocker with Node.JS](#using-web-unblocker-with-nodejs)
+  * [What does handling CAPTCHA with Puppeteer mean?](#what-does-handling-captcha-with-puppeteer-mean)
+  * [Practical use cases](#practical-use-cases)
+  * [Why choose Oxylabs?](#why-choose-oxylabs)
+  * [FAQ](#faq)
+  * [Learn more](#learn-more)
+  * [Contacts](#contacts)
 
-To access protected websites, you must bypass CAPTCHA. Puppeteer, a Node.js library with a user-friendly API for managing Chrome/Chromium via the DevTools Protocol, can help. It can run in full-browser mode instead of headless mode.
+## What does handling CAPTCHA with Puppeteer mean?
+
+A CAPTCHA is not usually shown at random: it is the result of a site deciding that a visitor looks
+automated. Handling it with Puppeteer therefore means removing the reasons it was triggered —
+headless giveaways, a default fingerprint, a datacenter IP — rather than solving the puzzle itself.
+
+This guide takes three steps in order. First it reproduces the problem with plain Puppeteer. Then it
+adds `puppeteer-extra-plugin-stealth`, which normalises the most obvious automation signals. Finally
+it routes requests through Web Unblocker, which handles proxy selection, fingerprinting, rendering
+and retries on the server side, so the page arrives without a browser of your own in the loop.
+
+To collect data from protected websites, your requests have to handle CAPTCHA. Puppeteer, a Node.js library with a user-friendly API for managing Chrome/Chromium via the DevTools Protocol, can help. It can run in full-browser mode instead of headless mode.
 
 Well, why isn’t Puppeteer enough? Automated access using Puppeteer often triggers CAPTCHA or blocks as websites detect the automation.
 
@@ -92,9 +109,9 @@ const puppeteer = require('puppeteer');
 })();
 ```
 
-## Using Puppeteer-stealth to bypass CAPTCHA
+## Using puppeteer-extra-plugin-stealth to handle CAPTCHA
 
-Here is the step-by-step procedure to implement this CAPTCHA bypass: 
+Here is the step-by-step procedure for handling CAPTCHA this way: 
 
 ### 1. To start, you need to install the `puppeteer-extra` and `puppeteer-extra-plugin-stealth` packages.
 
@@ -133,7 +150,7 @@ puppeteerExtra.use(Stealth());
 })();
 ```
 
-The `setUserAgent` method makes our requests imitate a real browser's User-Agent, making our automated headless browsers appear more like regular users. Setting one of the common User-Agent strings helps evade detection and bypass anti-bot mechanisms that analyze the User-Agent header.
+The `setUserAgent` method sets a standard browser's User-Agent, so our headless browser presents a standard browser environment. Setting one of the common User-Agent strings keeps requests consistent for anti-bot mechanisms that analyze the User-Agent header.
 
 Here is what our complete script looks like:
 
@@ -266,7 +283,62 @@ const password = '<Your-password>';
 })();
 ```
 
+## Practical use cases
 
+| Use case | Which approach fits |
+| --- | --- |
+| A one-off scrape of a lightly protected page | Plain Puppeteer, headful |
+| A script that is challenged occasionally | `puppeteer-extra-plugin-stealth` |
+| Unattended collection at volume | Web Unblocker, so access is handled server-side |
+| Pages that need JavaScript rendered | Web Unblocker's built-in rendering |
+| Visual checks and screenshots | Puppeteer locally, or a PNG response from Web Unblocker |
+| Market-specific pages | A geo-targeted request, so the page matches the market |
 
+## Why choose Oxylabs?
 
+- **Access handled for you:** JavaScript rendering, proxy rotation and traffic challenges are the service's problem, not your code's.
+- **One of the largest proxy pools on the market:** 175M+ residential IPs across 195 countries, with country, city, state, ZIP, ASN and coordinate-level targeting.
+- **Stability you can plan around:** an average 99.9% uptime, with 24/7 system maintenance by in-house engineers.
+- **Pay for results, not attempts:** you are charged for successfully delivered results — see [pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=bypass-captcha-puppeteer&groupid=877).
+- **Support around the clock:** 24/7 support, trusted by 15,000+ clients globally.
 
+To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
+
+## FAQ
+
+### Can Puppeteer solve a CAPTCHA?
+
+No, and that is not the goal here. The goal is reliable access: a request that does not trigger a
+challenge needs no solving.
+
+### Does puppeteer-extra-plugin-stealth always work?
+
+No. It normalises the best-known headless signals, which is often enough for simple protection and
+not enough for sites that also weigh IP reputation and behaviour.
+
+### Why use Web Unblocker instead of a browser plugin?
+
+Because the work moves off your machine. Proxy selection, fingerprinting, rendering and retries all
+happen server-side, so there is no browser fleet to run and keep patched.
+
+### Do I still need Puppeteer if I use Web Unblocker?
+
+Not for fetching pages — Web Unblocker renders them itself, and it is not designed to be driven by
+your own headless browser. Keep Puppeteer for local work that genuinely needs a browser you control.
+
+### Is handling CAPTCHA legal?
+
+Collecting public data is generally permitted; the target's terms still apply, and reaching
+non-public content behind an access control is a different matter. Take legal advice for anything
+commercially important.
+
+## Learn more
+
+- [Web Unblocker](https://oxylabs.io/products/web-unblocker?utm_source=github&utm_medium=referral&utm_content=bypass-captcha-puppeteer&groupid=877)
+- [Web Unblocker documentation](https://developers.oxylabs.io/products/web-unblocker?utm_source=github&utm_medium=referral&utm_content=bypass-captcha-puppeteer&groupid=877)
+- [Pricing](https://oxylabs.io/products/web-unblocker/pricing?utm_source=github&utm_medium=referral&utm_content=bypass-captcha-puppeteer&groupid=877)
+- [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=bypass-captcha-puppeteer&groupid=877)
+
+## Contacts
+
+If you have questions or need support, reach out at [support@oxylabs.io](mailto:support@oxylabs.io), through live chat on the [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=bypass-captcha-puppeteer&groupid=877), or join our [Discord community](https://discord.gg/Pds3gBmKMH). You can also watch on [YouTube](https://www.youtube.com/@oxylabs) and follow Oxylabs on [GitHub](https://github.com/oxylabs). For enterprise inquiries, contact your dedicated account manager.
